@@ -8,5 +8,5 @@ https://dev.to/elevado/create-a-custom-jackson-jsonserializer-und-jsondeserializ
 
 | Jackson Version | Branch                                                                              |
 |-----------------|-------------------------------------------------------------------------------------|
-| 2.x             | [main](https://github.com/alaugks/article-jackson-serializer)                       |
+| 2.x             | [jackson-v2](https://github.com/alaugks/article-jackson-serializer/tree/jackson-v3)                       |
 | 3.x             | [jackson-v3](https://github.com/alaugks/article-jackson-serializer/tree/jackson-v3) |
